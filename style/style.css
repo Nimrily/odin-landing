@@ -4,16 +4,50 @@ body {
 
 .view {
     display: flex;
+    flex-direction: column;
+    height: 100vh;
+    padding: auto 30px;
+    margin: -10px;
 }
 
 .logo {
     display: flex;
+    align-items: center;
+    margin-left: 30px;
 }
 
 .links {
     display: flex;
+    margin-right: 30px;
+    justify-content: space-between;
 }
 
 .content {
     display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+header {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    background-color: #1F2937;
+    color: white;
+}
+
+ul {
+    list-style-type: none;
+    display: flex;
+    flex-direction: row;
+    font-size: 15px;
+    align-items: center;
+}
+
+li {
+    margin: auto 5px;
+}
+
+a {
+    text-decoration: none;
 }
