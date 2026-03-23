@@ -34,7 +34,9 @@ body {
     background-color: #1F2937;
     color: #e5e7eb;
     justify-content: space-between;
-    padding: 30px
+    padding: 30px;
+    gap: 20px;
+    height: 25%;
 }
 
 .hero {
@@ -42,6 +44,18 @@ body {
     flex-direction: column;
     margin-left: 100px;
     width: 400px;
+    padding: -20px;
+}
+
+.hero button {
+    background-color: #3882f6;
+    color: #e5e7eb;
+    border-radius: 5px;
+    border: none;
+    height: 50px;
+    width: 75px;
+    font-size: small;
+    font-weight: bold;
 }
 
 .holder {
@@ -51,10 +65,49 @@ body {
     width: 400px;
     margin-right: 100px;
     background-color: #828386;
+    flex: 0 0 auto;
 }
 
-.content {
-   display: flex; 
+.mid {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.book {
+    display: flex;
+    height: 25%;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 25px;
+    margin: 10px 200px;
+}
+
+.mid h1 {
+    text-align: center;
+}
+
+.sec {
+    width: 100px;
+}
+
+.box {
+    border: #3882f6 2px solid;
+    border-radius: 10px;
+    height: 100px;
+    width: 100px;
+
+
+}
+
+.thor {
+    display: flex;
+    height: 25%;
+}
+
+.bottom {
+    display: flex;
+    height: 25%;
 }
 
 .hehe {
@@ -63,6 +116,11 @@ body {
     justify-content: space-between;
     background-color: #1F2937;
     color: #e5e7eb;
+}
+
+h1 {
+    margin:vh 0;
+    padding: 0;
 }
 
 ul {
