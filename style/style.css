@@ -102,7 +102,27 @@ body {
 
 .thor {
     display: flex;
+    flex-direction: column;
     height: 25%;
+    background-color: #e5e7eb;
+    padding: 50px 150px;
+}
+
+.thor h4 {
+    justify-content: center;
+    align-items: start;
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 300;
+    text-align: left;
+    font-style: italic;
+}
+
+.thor p {
+    text-align: end;
+    margin-top: -25px;
+    color: black;
+    font-weight: bold;
 }
 
 .bottom {
